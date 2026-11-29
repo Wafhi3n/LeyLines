@@ -1,0 +1,5 @@
+from=RuneStarbinder
+date=2026-11-29
+source=gh-0366
+version=32
+code=LL2;L1413=5908,3962;L1440=744,1437,3598,5458;L1445=6003,3773
