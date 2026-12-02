@@ -14,7 +14,7 @@
 -- jeu (LeyLines_Thanks.lua). Un pseudo n'y entre que fait de lettres, chiffres, tiret et souligné.
 local _, LL = ...
 
-LL.DATA_VERSION = 31
+LL.DATA_VERSION = 32
 
 LL.THANKS = {
     [2] = { "Wafhien" },
@@ -47,6 +47,7 @@ LL.THANKS = {
     [29] = { "andreaskristan86-creator" },
     [30] = { "Guldred", "Nolo803", "Narii2623", "kkatee", "kmf101", "ultradivinus" },
     [31] = { "lpbarry1987-dot", "isaacoolbeans", "vananyask1", "UnknownUser6543", "therealdragoon-ux" },
+    [32] = { "kendog0013" },
 }
 
 LL.DATA = {
@@ -214,9 +215,18 @@ LL.DATA = {
             0.0976, 0.2792, 25,
             0.6799, 0.7914, 30,
             0.7653, 0.6730, 30,
+            0.2063, 0.3218, 32,
+        },
+        [1441] = {
+            0.4231, 0.4946, 32,
+            0.5473, 0.4802, 32,
         },
         [1442] = {
             0.7486, 0.9447, 20,
+            0.7259, 0.5760, 32,
+        },
+        [1445] = {
+            0.3306, 0.3077, 32,
         },
         [2521] = {
             0.4661, 0.3814, 17,
