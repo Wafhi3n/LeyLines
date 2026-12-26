@@ -14,7 +14,7 @@
 -- jeu (LeyLines_Thanks.lua). Un pseudo n'y entre que fait de lettres, chiffres, tiret et souligné.
 local _, LL = ...
 
-LL.DATA_VERSION = 31
+LL.DATA_VERSION = 32
 
 LL.THANKS = {
     [2] = { "Wafhien" },
@@ -47,6 +47,7 @@ LL.THANKS = {
     [29] = { "andreaskristan86-creator" },
     [30] = { "Guldred", "Nolo803", "Narii2623", "kkatee", "kmf101", "ultradivinus" },
     [31] = { "lpbarry1987-dot", "isaacoolbeans", "vananyask1", "UnknownUser6543", "therealdragoon-ux" },
+    [32] = { "forestelpy-debug" },
 }
 
 LL.DATA = {
@@ -61,6 +62,9 @@ LL.DATA = {
         },
         [1416] = {
             0.1989, 0.8615, 26,
+        },
+        [1417] = {
+            0.2602, 0.5967, 32,
         },
         [1420] = {
             0.5431, 0.6262, 23,
@@ -136,11 +140,19 @@ LL.DATA = {
             0.2033, 0.4268, 22,
             0.3312, 0.6671, 26,
             0.2677, 0.4926, 31,
+            0.8128, 0.4880, 32,
         },
         [1442] = {
             0.3637, 0.1254, 22,
             0.5874, 0.6592, 26,
             0.7838, 0.9786, 31,
+        },
+        [1443] = {
+            0.6980, 0.2123, 32,
+            0.5296, 0.5805, 32,
+            0.3969, 0.6140, 32,
+            0.5277, 0.7586, 32,
+            0.4566, 0.3242, 32,
         },
         [2521] = {
             0.3537, 0.3370, 2,
@@ -156,6 +168,9 @@ LL.DATA = {
             0.3383, 0.5538, 9,
             0.5050, 0.3338, 16,
             0.4831, 0.5849, 16,
+        },
+        [2652] = {
+            0.3426, 0.4649, 32,
         },
     },
     V = {
